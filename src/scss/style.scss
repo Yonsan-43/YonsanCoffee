@@ -608,6 +608,7 @@ th {
 
 .l-header__right--burger {
   text-align: center;
+
 }
 
 .l-header__info {
@@ -699,7 +700,7 @@ th {
     margin-bottom: 20px;
     margin-top: 40px;
     height: 40px;
-    padding-top: 1.1em;
+    // padding-top: 1.1em;
     font-size: 0.8em;
   }
 }
@@ -776,7 +777,7 @@ th {
     margin: 0;
     text-align: center;
     height: 40px;
-    padding-top: 1.1em;
+    // padding-top: 1.1em;
     font-size: 0.8em;
   }
 }
@@ -875,7 +876,9 @@ th {
     transition: transform 0.4s ease;
   }
 }
-
+.u-mi-auto a{
+  margin-inline: auto;
+}
 .c-media__badge {
   background-color: $cAppearance;
   border: 1px solid $cGray;
@@ -1038,7 +1041,7 @@ th {
   }
 
   &[aria-expanded = "true"]{
-      background-color: $cWhite;
+      background-color: #E4E4DE;
       // z-index: 120;
       > span {
         background-color: $cAppearance;

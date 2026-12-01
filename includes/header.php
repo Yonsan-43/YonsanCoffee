@@ -27,8 +27,10 @@
                         <?php endforeach; ?>
                     </nav><!-- /.c-gnav -->
                     <div class="l-header__right--burger">
-                        <a href="<?php echo esc_url(home_url('/home/contact')); ?>" type="button" class="c-btn__doc-request c-btn__doc-request--header">CART</a>
-                        <a href="<?php echo esc_url(home_url('/home/contact')); ?>" type="button" class="c-btn__contact">CONTACT</a>
+                        <div class="u-mi-auto">
+                            <a href="<?php echo esc_url(home_url('/home/contact')); ?>" type="button" class="c-btn__doc-request c-btn__doc-request--header">CART</a>
+                            <a href="<?php echo esc_url(home_url('/home/contact')); ?>" type="button" class="c-btn__contact">CONTACT</a>
+                        </div>
                         <div class="l-header__info">
                             <p class="l-header__info__time">WEEKDAYS 08:00〜20:00</p>
                             <div class="c-tel">
